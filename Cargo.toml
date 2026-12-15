@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/vust",
+    "crates/vust-core",
+    "crates/vust-macro",
+    "crates/vust-dom",
+    "crates/vust-router",
+    "examples/counter"
+, "crates/vust-server"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+vust = { path = "crates/vust", version = "0.1.0" }
+vust-core = { path = "crates/vust-core", version = "0.1.0" }
+vust-macro = { path = "crates/vust-macro", version = "0.1.0" }
+vust-dom = { path = "crates/vust-dom", version = "0.1.0" }
+vust-router = { path = "crates/vust-router", version = "0.1.0" }
+
+# WASM / DOM stack
+wasm-bindgen = "0.2"
+js-sys = "0.3"
+
+[profile.release]
+lto = true
+opt-level = "z"       # Ottimizza la dimensione del binario .wasm
+codegen-units = 1
+panic = "abort"       # Riduce drasticamente la size di WASM eliminando l'unwinding

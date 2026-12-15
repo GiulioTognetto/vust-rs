@@ -1,0 +1,9 @@
+[package]
+name = "vust-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tiny_http = "0.12"
+wasm-bindgen-cli-support = "=0.2.130"

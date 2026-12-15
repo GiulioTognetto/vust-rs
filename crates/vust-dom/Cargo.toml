@@ -1,0 +1,33 @@
+[package]
+name = "vust-dom"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+vust-core.workspace = true
+wasm-bindgen.workspace = true
+js-sys.workspace = true
+
+[dependencies.web-sys]
+version = "0.3"
+features = [
+    "Window",
+    "Document",
+    "DocumentFragment",
+    "Element",
+    "HtmlElement",
+    "HtmlHeadElement",
+    "HtmlInputElement",
+    "HtmlTextAreaElement",
+    "HtmlSelectElement",
+    "HtmlTemplateElement",
+    "Node",
+    "NodeList",
+    "Event",
+    "EventTarget",
+    "MouseEvent",
+    "KeyboardEvent",
+    "AddEventListenerOptions",
+    "Text",
+]
