@@ -1,5 +1,7 @@
 # Vust — Vue-inspired WebAssembly Framework for Rust
 
+> ⚠️ **Warning**: This is just a project created for fun in a single evening; do not use it in production.
+
 **Vust** (`vust`) is a Vue.js-inspired WebAssembly web framework written in Rust. Unlike existing Rust frontend frameworks (Leptos, Dioxus, Yew) that rely on fine-grained signal closures, runtime dependency graphs, or full Virtual DOM diffing, Vust models components around **explicit Rust traits**, **typed contiguous state structs**, and **compile-time bitmask dirty-tracking**.
 
 ## Core Philosophy
